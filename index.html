@@ -87,6 +87,8 @@
     
         /* スマホ幅（縦）でも式とブロックが切れないようにする */
         @media (max-width: 700px) {
+            /* 問題全体を、ブラウザバーを除いた見える画面の縦中央に置く */
+            body { box-sizing: border-box; padding: 16px 0; min-height: 100dvh; }
             .formula-container { gap: 8px; margin-bottom: 48px; font-size: 34px; }
             .input-box { width: 62px; height: 62px; border-width: 3px; }
             .stage-wrapper { padding: 40px 6px; }
